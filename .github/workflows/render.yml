@@ -1,0 +1,33 @@
+name: Render site
+
+# Runs only when started by hand from the Actions tab
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+
+      # GitHub's servers are case-sensitive; match the file names used in _quarto.yml
+      - name: Match file name case
+        run: |
+          if [ -f research.qmd ]; then mv research.qmd Research.qmd; fi
+          if [ -f publications.qmd ]; then mv publications.qmd Publications.qmd; fi
+
+      - name: Render
+        run: quarto render
+
+      - name: Commit rendered site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Render site"
+          git push
