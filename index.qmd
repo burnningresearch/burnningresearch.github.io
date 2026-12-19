@@ -27,7 +27,7 @@ format:
 
 ## Welcome
 ::: {.hero}
-Welcome to the EMC<sup>2</sup> Lab at UNC Charlotte. We are interested in understanding, designing, and optimizing multi-phase, mutli-scale, thermochemically reacting systems to enable next-generation energy, propulsion, and critical materials technologies. We utilize both experimental and modeling approaches, ranging from lab-scale tests and quantitative diagnostics to computer-assitsted theoretical modeling, to reveal fundmental physcial and chemical mechanisms controlling key process in these systems. 
+Welcome to the EMC<sup>2</sup> Lab at UNC Charlotte. We are interested in understanding, designing, and optimizing multi-phase, multi-scale, thermochemically reacting systems to enable next-generation energy, propulsion, and critical materials technologies. We utilize both experimental and modeling approaches, ranging from lab-scale tests and quantitative diagnostics to computer-assisted theoretical modeling, to reveal fundamental physical and chemical mechanisms controlling key processes in these systems. 
 
 :::
 
@@ -35,21 +35,21 @@ Welcome to the EMC<sup>2</sup> Lab at UNC Charlotte. We are interested in unders
 
 ::: {.box}
 We welcome PhD students, postdoctoral researchers, and visiting students
-interested in developping next-generation energy，propulsion, and sustainable material processing technology based on fundemental mechanism, unrevealed through experimetal, theoretical, and computational approches.
+interested in developing next-generation energy, propulsion, and sustainable material processing technologies based on fundamental mechanisms revealed through experimental, theoretical, and computational approaches.
 
-[Join Us — 2 PhD Openings, Apply by Dec 15](https://burnningresearch.github.io/Openning.html){.btn-app}
+[Join Us — PhD Openings Available](Openning.qmd){.btn-app}
 :::
 
 ## Research Directions
 
-We study thermochemical processes enabling sustainbable enegy converstion, high-performance propulsion, and critical material recycling by devlopping and utilizing advanced experimental and numerical methods.
+We study thermochemical processes enabling sustainable energy conversion, high-performance propulsion, and critical material recycling by developing and utilizing advanced experimental and numerical methods.
 
 ::: {.box-grid-3}
 
 ::: {.box}
 
 ::: {.text-center}
-### Advanced Optical Dignostics
+### Advanced Optical Diagnostics
 :::
 
 ::: {.research-figure}
@@ -74,7 +74,7 @@ We study thermochemical processes enabling sustainbable enegy converstion, high-
 ::: {.box}
 
 ::: {.text-center}
-### Aeropace Propulsion
+### Aerospace Propulsion
 :::
 
 ::: {.research-figure}
@@ -222,10 +222,10 @@ International Conference on Learning Representations (ICLR), 2025
 ::: {.box .contact-box}
 **Email:** <dning@charlotte.edu>
 
-**Address:** COM 1, 13 Computing Drive, Singapore 117417
+**Address:** Department of Mechanical Engineering and Engineering Science, University of North Carolina at Charlotte, 9201 University City Blvd, Charlotte, NC 28223
 :::
 
 ##
 ::: {.text-center style="font-size:0.75rem; color:#111; margin-top:2rem;"}
-© 2026 EMC<sup>2</sup></span> Lab. All rights reserved.
+© 2026 EMC<sup>2</sup> Lab. All rights reserved.
 :::

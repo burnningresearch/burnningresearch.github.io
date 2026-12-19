@@ -1,5 +1,41 @@
 ---
-title: "About"
+title: "News"
+page-layout: article
+title-block-banner: false
+css: style.css
+format:
+  html:
+    grid:
+      body-width: 1000px
+      margin-width: 300px
 ---
 
-About this site
+## Lab News
+
+::: {.pub-list-wrap}
+
+::: {.pub-list}
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### EMC<sup>2</sup> Lab was founded
+
+::: {.pub-authors}
+Daoguan Ning joins the Department of Mechanical Engineering and Engineering Science at the University of North Carolina, Charlotte as an Assistant Professor
+:::
+
+::: {.pub-venue}
+Charlotte, **21 Jun. 2026**. # Lab Event
+:::
+:::
+
+:::
+
+:::
+
+:::
+
+##
+::: {.text-center style="font-size:0.75rem; color:#111; margin-top:2rem;"}
+© 2026 EMC<sup>2</sup> Lab. All rights reserved.
+:::

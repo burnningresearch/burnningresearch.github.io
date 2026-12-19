@@ -1,6 +1,6 @@
 ---
 title: "People"
-#description: "Presetn and post members of the Lab"
+#description: "Present and past members of the Lab"
 page-layout: article
 title-block-banner: false
 css: style.css
@@ -11,7 +11,7 @@ format:
       margin-width: 300px
 ---
 
-## Principle Investigator
+## Principal Investigator
 
 ::: {.box}
 
@@ -50,53 +50,25 @@ University of North Carolina, Charlotte
 ## Graduate Students
 
 ::: {.box}
-### Adaptive Robot Policies
-
-How can robot policies adapt dynamically at inference time to handle new
-tasks, environments, and embodiment variations?
-:::
-
-::: {.box}
-### Interactive World Models
-
-How can structured world models help agents anticipate spatial, temporal,
-and physical interactions before acting?
-:::
-
-::: {.box}
-### Proactive Self-Improvement
-
-How can agents verify and learn from their own predictions to improve
-continually with minimal human supervision?
+We are recruiting! See [Openings](Openning.qmd) for current positions.
 :::
 
 ## Undergraduate Students
 
 ::: {.box}
-### Proactive Self-Improvement
-
-How can agents verify and learn from their own predictions to improve
-continually with minimal human supervision?
+We are recruiting! See [Openings](Openning.qmd) for current positions.
 :::
-
 
 ## Research Staff
 
 ::: {.box}
-### Proactive Self-Improvement
-
-How can agents verify and learn from their own predictions to improve
-continually with minimal human supervision?
+We are recruiting! See [Openings](Openning.qmd) for current positions.
 :::
-
 
 ## Visiting Scholars
 
 ::: {.box}
-### Adaptive Robot Policies
-
-How can robot policies adapt dynamically at inference time to handle new
-tasks, environments, and embodiment variations?
+We are recruiting! See [Openings](Openning.qmd) for current positions.
 :::
 
 ## Alumni
@@ -110,5 +82,5 @@ tasks, environments, and embodiment variations?
 
 ##
 ::: {.text-center style="font-size:0.75rem; color:#111; margin-top:2rem;"}
-© 2026 EMC<sup>2</sup></span> Lab. All rights reserved.
+© 2026 EMC<sup>2</sup> Lab. All rights reserved.
 :::
