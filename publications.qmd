@@ -1,6 +1,5 @@
 ---
 title: "Publications"
-description: "For the full publication list, please refer to the [Google Scholar](https://scholar.google.com/citations?user=189buh4AAAAJ&hl=zh-CN&oi=ao)profile."
 page-layout: article
 title-block-banner: false
 css: style.css
@@ -11,7 +10,38 @@ format:
       margin-width: 300px
 ---
 
+For the full and most current list, see the [Google Scholar](https://scholar.google.com/citations?user=189buh4AAAAJ&hl=en) profile.
+
 ## Journal Articles
+
+### 2027
+
+::: {.pub-list-wrap}
+
+::: {.pub-list}
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Quantification of the heating rates of particles in laminar iron dust flames via a multi-parameter diagnostics approach
+
+::: {.pub-authors}
+Thomas Krenn, Tao Li, **Daoguan Ning**, Benjamin Böhm, Andreas Dreizler
+:::
+
+::: {.pub-venue}
+*Fuel* 428, 140491, 2027
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.fuel.2026.140491){.pub-link}
+:::
+:::
+
+:::
+
+:::
+
 ### 2026
 
 ::: {.pub-list-wrap}
@@ -20,91 +50,145 @@ format:
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment
+#### Combustion characteristics of sub-millimeter aluminum droplets in high-temperature steam
 
 ::: {.pub-authors}
-Jacky Kwok, Xilun Zhang, Mengdi Xu, Yuejiang Liu, Azalia Mirhoseini, Chelsea Finn, Marco Pavone
+Shuguo Shi, **Daoguan Ning**, Thomas Krenn, Haowen Chen, Can Ruan, Tao Li, Andreas Dreizler
 :::
 
 ::: {.pub-venue}
-ECCV, 2026. **Best Paper Finalist**, CVPR Scalable Robot Learning Workshop
+*Advanced Powder Technology* 37, 105469, 2026
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://arxiv.org/abs/2602.12281){.pub-link} [Project](https://cover-vla.github.io){.pub-link} [Code](https://github.com/cover-vla/cover-vla){.pub-link}
+[Paper](https://doi.org/10.1016/j.apt.2026.105469){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies
+#### Self-propagating aluminothermic reduction for recycling key battery materials
 
 ::: {.pub-authors}
-Yinpei Dai, Hongze Fu, Jayjun Lee, Yuejiang Liu, Haoran Zhang, Jianing Yang, Chelsea Finn, Nima Fazeli, Joyce Chai
+Matthew Szedlock, Dongwon Ka, Yuzhe Li, Mathias Kiefer, Dongjae Kong, **Daoguan Ning**, Wylie Kau, William Tarpeh, Xiaolin Zheng
 :::
 
 ::: {.pub-venue}
-International Conference on Machine Learning (ICML), 2026. **Oral (0.7%)**
+*Separation and Purification Technology* 420, 140348, 2026
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://arxiv.org/abs/2603.04639){.pub-link} [Project](https://robomme.github.io/){.pub-link} [Code](https://github.com/RoboMME/robomme_benchmark){.pub-link}
+[Paper](https://doi.org/10.1016/j.seppur.2026.140348){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Learning Long-Context Diffusion Policies via Past-Token Prediction
+#### Steam-diluted iron combustion enabling simultaneous burn-rate enhancement and nanoparticle mitigation
 
 ::: {.pub-authors}
-Marcel Torne, Andy Tang, Yuejiang Liu, Chelsea Finn
+**Daoguan Ning**
 :::
 
 ::: {.pub-venue}
-Conference on Robot Learning (CoRL), 2025. **Best Paper**, RSS Robot Representation Workshop
+*International Journal of Heat and Mass Transfer* 264, 128730, 2026
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://arxiv.org/abs/2505.09561){.pub-link} [Project](https://long-context-dp.github.io/){.pub-link} [Code](https://github.com/long-context-dp/ldp){.pub-link}
+[Paper](https://doi.org/10.1016/j.ijheatmasstransfer.2026.128730){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Demo-SCORE: Curating Demonstrations using Online Experience
+#### Ignition temperature and combustion dynamics of B-HTPB composite microparticles
 
 ::: {.pub-authors}
-Annie Chen, Alec Lessing, Yuejiang Liu, Chelsea Finn
+**Daoguan Ning**, Dongwon Ka, Andy Huu Huynh, Yuzhe Li, Xiaolin Zheng
 :::
 
 ::: {.pub-venue}
-Robotics: Science and Systems (RSS), 2025
+*Combustion and Flame* 286, 114804, 2026
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://arxiv.org/abs/2503.03707){.pub-link} [Project](https://anniesch.github.io/demo-score/){.pub-link} [Code](https://github.com/alessing/demo-score){.pub-link}
+[Paper](https://doi.org/10.1016/j.combustflame.2026.114804){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Bidirectional Decoding: Improving Action Chunking via Guided Test-Time Sampling
+#### Combustion characteristics of single iron particles under ammonia co-firing conditions
 
 ::: {.pub-authors}
-Yuejiang Liu, Jubayer Ibn Hamid, Annie Xie, Yoonho Lee, Max Du, Chelsea Finn
+Jingruo Chen, Kun Li, Fan Peng, **Daoguan Ning**, Xiaocheng Mi, Yutao Zheng, Shijie Xu, Dongping Chen, Xin Wen, Yingzheng Liu, Weiwei Cai
 :::
 
 ::: {.pub-venue}
-International Conference on Learning Representations (ICLR), 2025
+*Combustion and Flame* 285, 114780, 2026
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://arxiv.org/abs/2408.17355){.pub-link} [Project](https://bid-robot.github.io/){.pub-link} [Code](https://github.com/YuejiangLIU/bid_diffusion){.pub-link}
+[Paper](https://doi.org/10.1016/j.combustflame.2026.114780){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Critical nanoparticle formation in iron combustion: single particle experiments with in-situ multi-parameter diagnostics aided by multi-scale simulations
+
+::: {.pub-authors}
+Tao Li, Bich-Diep Nguyen, Yawei Gao, Leon Elsässer, **Daoguan Ning**, Arne Scholtissek, Adri C.T. van Duin, Christian Hasse, Benjamin Böhm
+:::
+
+::: {.pub-venue}
+*Fuel* 404, 136303, 2026
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.fuel.2025.136303){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Ignition temperature of porous hydrogen direct reduced iron particles with inhomogeneous impurities
+
+::: {.pub-authors}
+Yuhang Li, Tao Li, Laurine Choisez, Lillian Ahmad, Can Ruan, **Daoguan Ning**, Andreas Dreizler
+:::
+
+::: {.pub-venue}
+*Proceedings of the Combustion Institute* 42, 106642, 2026
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.proci.2026.106642){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Circular flame experiments quantify burn rate and stretch sensitivity in Al/PVDF solid composites
+
+::: {.pub-authors}
+Dongwon Ka, **Daoguan Ning**, Stephen D. Tse, Xiaolin Zheng
+:::
+
+::: {.pub-venue}
+*Proceedings of the Combustion Institute* 42, 106661, 2026
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.proci.2026.106661){.pub-link}
 :::
 :::
 
@@ -112,8 +196,7 @@ International Conference on Learning Representations (ICLR), 2025
 
 :::
 
-
-### 2025 
+### 2025
 
 ::: {.pub-list-wrap}
 
@@ -121,19 +204,55 @@ International Conference on Learning Representations (ICLR), 2025
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment
+#### A novel approach for modeling iron microparticle oxidation during the reactive cooling process
 
 ::: {.pub-authors}
-Jacky Kwok, Xilun Zhang, Mengdi Xu, Yuejiang Liu, Azalia Mirhoseini, Chelsea Finn, Marco Pavone
+**Daoguan Ning**, Arne Scholtissek, Andreas Dreizler
 :::
 
 ::: {.pub-venue}
-ECCV, 2026. **Best Paper Finalist**, CVPR Scalable Robot Learning Workshop
+*Combustion and Flame* 279, 114313, 2025
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://arxiv.org/abs/2602.12281){.pub-link} [Project](https://cover-vla.github.io){.pub-link} [Code](https://github.com/cover-vla/cover-vla){.pub-link}
+[Paper](https://doi.org/10.1016/j.combustflame.2025.114313){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Nanoparticle formation in the boundary layer of burning iron microparticles: Modeling and simulation
+
+::: {.pub-authors}
+Bich-Diep Nguyen, Arne Scholtissek, Tao Li, **Daoguan Ning**, Oliver Thomas Stein, Andreas Dreizler, Christian Hasse
+:::
+
+::: {.pub-venue}
+*Chemical Engineering Journal* 507, 160039, 2025
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.cej.2025.160039){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Oxidation progress and inner structure during single micron-sized iron particles combustion in a hot oxidizing atmosphere
+
+::: {.pub-authors}
+Anton Sperling, Max P. Deutschmann, **Daoguan Ning**, Jonas Spielmann, Tao Li, Ulrike I. Kramm, Hermann Nirschl, Benjamin Böhm, Andreas Dreizler
+:::
+
+::: {.pub-venue}
+*Fuel* 381, 133147, 2025
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.fuel.2024.133147){.pub-link}
 :::
 :::
 
@@ -149,19 +268,127 @@ ECCV, 2026. **Best Paper Finalist**, CVPR Scalable Robot Learning Workshop
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment
+#### Size-resolved ignition temperatures of isolated iron microparticles
 
 ::: {.pub-authors}
-Jacky Kwok, Xilun Zhang, Mengdi Xu, Yuejiang Liu, Azalia Mirhoseini, Chelsea Finn, Marco Pavone
+**Daoguan Ning**, Yuhang Li, Tao Li, Benjamin Böhm, Andreas Dreizler
 :::
 
 ::: {.pub-venue}
-ECCV, 2026. **Best Paper Finalist**, CVPR Scalable Robot Learning Workshop
+*Combustion and Flame* 270, 113779, 2024
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://arxiv.org/abs/2602.12281){.pub-link} [Project](https://cover-vla.github.io){.pub-link} [Code](https://github.com/cover-vla/cover-vla){.pub-link}
+[Paper](https://doi.org/10.1016/j.combustflame.2024.113779){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Temperature of burning iron microparticles with in-situ resolved initial sizes
+
+::: {.pub-authors}
+**Daoguan Ning**, Tao Li, Benjamin Böhm, Andreas Dreizler
+:::
+
+::: {.pub-venue}
+*Combustion and Flame* 270, 113737, 2024
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.combustflame.2024.113737){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### A quantitative theory for heterogeneous combustion of nonvolatile metal particles in the diffusion-limited regime
+
+::: {.pub-authors}
+**Daoguan Ning**, Andreas Dreizler
+:::
+
+::: {.pub-venue}
+*Combustion and Flame* 269, 113692, 2024
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.combustflame.2024.113692){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Temperature evolution of laser-ignited micrometric iron particles: A comprehensive experimental data set and numerical assessment of laser heating impact
+
+::: {.pub-authors}
+Leon C. Thijs, **Daoguan Ning**, Yuriy S. Shoshin, Thijs Hazenberg, XiaoCheng Mi, Jeroen A. van Oijen, Philip de Goey
+:::
+
+::: {.pub-venue}
+*Applications in Energy and Combustion Science* 19, 100284, 2024
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.jaecs.2024.100284){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Ignition and kinetic-limited oxidation analysis of single iron microparticles in hot laminar flows
+
+::: {.pub-authors}
+Bich-Diep Nguyen, Daniel Braig, Arne Scholtissek, **Daoguan Ning**, Tao Li, Andreas Dreizler, Christian Hasse
+:::
+
+::: {.pub-venue}
+*Fuel* 371, 131866, 2024
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.fuel.2024.131866){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Experimental and theoretical study of single iron particle combustion under low-oxygen dilution conditions
+
+::: {.pub-authors}
+**Daoguan Ning**, Thijs Hazenberg, Yuriy Shoshin, Jeroen A. van Oijen, Giulia Finotello, L.P.H. de Goey
+:::
+
+::: {.pub-venue}
+*Fuel* 357, 129718, 2024
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.fuel.2023.129718){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Modeling the oxidation of iron microparticles during the reactive cooling phase
+
+::: {.pub-authors}
+Johannes Mich, Alisson Kwiatkowski da Silva, **Daoguan Ning**, Tao Li, Dierk Raabe, Benjamin Böhm, Andreas Dreizler, Christian Hasse, Arne Scholtissek
+:::
+
+::: {.pub-venue}
+*Proceedings of the Combustion Institute* 40, 105538, 2024
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.proci.2024.105538){.pub-link}
 :::
 :::
 
@@ -169,10 +396,265 @@ ECCV, 2026. **Best Paper Finalist**, CVPR Scalable Robot Learning Workshop
 
 :::
 
-## Conference Paper
-### 2026
+### 2023
+
+::: {.pub-list-wrap}
+
+::: {.pub-list}
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Multi-stage oxidation of iron particles in a flame-generated hot laminar flow
+
+::: {.pub-authors}
+**Daoguan Ning**, Tao Li, Johannes Mich, Arne Scholtissek, Benjamin Böhm, Andreas Dreizler
+:::
+
+::: {.pub-venue}
+*Combustion and Flame* 256, 112950, 2023
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.combustflame.2023.112950){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Thermal inertia effect of reactive sources on one-dimensional discrete combustion wave propagation
+
+::: {.pub-authors}
+**Daoguan Ning**, Yuriy Shoshin
+:::
+
+::: {.pub-venue}
+*Combustion and Flame* 253, 112790, 2023
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.combustflame.2023.112790){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Size evolution during laser-ignited single iron particle combustion
+
+::: {.pub-authors}
+**Daoguan Ning**, Yuriy Shoshin, Jeroen van Oijen, Giulia Finotello, Philip de Goey
+:::
+
+::: {.pub-venue}
+*Proceedings of the Combustion Institute* 39, 3561-3571, 2023
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.proci.2022.07.030){.pub-link}
+:::
+:::
+
+:::
+
+:::
+
+### 2022
+
+::: {.pub-list-wrap}
+
+::: {.pub-list}
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Critical temperature for nanoparticle cloud formation during combustion of single micron-sized iron particle
+
+::: {.pub-authors}
+**Daoguan Ning**, Yuriy Shoshin, Jeroen A. van Oijen, Giulia Finotello, L.P.H. de Goey
+:::
+
+::: {.pub-venue}
+*Combustion and Flame* 244, 112296, 2022
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.combustflame.2022.112296){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Temperature and phase transitions of laser-ignited single iron particle
+
+::: {.pub-authors}
+**Daoguan Ning**, Yuriy Shoshin, Martijn van Stiphout, Jeroen van Oijen, Giulia Finotello, Philip de Goey
+:::
+
+::: {.pub-venue}
+*Combustion and Flame* 236, 111801, 2022
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.combustflame.2021.111801){.pub-link}
+:::
+:::
+
+:::
+
+:::
+
+### 2021
+
+::: {.pub-list-wrap}
+
+::: {.pub-list}
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Burn time and combustion regime of laser-ignited single iron particle
+
+::: {.pub-authors}
+**Daoguan Ning**, Yuriy Shoshin, Jeroen A. van Oijen, Giulia Finotello, L.P.H. de Goey
+:::
+
+::: {.pub-venue}
+*Combustion and Flame* 230, 111424, 2021
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.combustflame.2021.111424){.pub-link}
+:::
+:::
+
+:::
+
+:::
+
+### 2018
+
+::: {.pub-list-wrap}
+
+::: {.pub-list}
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### A numerical study of the effects of CO<sub>2</sub> and H<sub>2</sub>O on the ignition characteristics of syngas in a micro flow reactor
+
+::: {.pub-authors}
+**Daoguan Ning**, Shixuan Wang, Aiwu Fan, Hong Yao
+:::
+
+::: {.pub-venue}
+*International Journal of Hydrogen Energy* 43, 22649-22657, 2018
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.ijhydene.2018.10.060){.pub-link}
+:::
+:::
+
+:::
+
+:::
+
+### 2017
+
+::: {.pub-list-wrap}
+
+::: {.pub-list}
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Effect of radiation emission and reabsorption on flame temperature and NO formation in H<sub>2</sub>/CO/air counterflow diffusion flames
+
+::: {.pub-authors}
+**Daoguan Ning**, Aiwu Fan, Hong Yao
+:::
+
+::: {.pub-venue}
+*International Journal of Hydrogen Energy* 42, 22015-22026, 2017
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.ijhydene.2017.07.114){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Experimental investigation on non-premixed methane/air combustion in Y-shaped meso-scale combustors with/without fibrous porous media
+
+::: {.pub-authors}
+**Daoguan Ning**, Yi Liu, Ying Xiang, Aiwu Fan
+:::
+
+::: {.pub-venue}
+*Energy Conversion and Management* 138, 22-29, 2017
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.enconman.2017.01.065){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Effects of fuel composition and strain rate on NO emission of premixed counter-flow H<sub>2</sub>/CO/air flames
+
+::: {.pub-authors}
+**Daoguan Ning**, Aiwu Fan, Hong Yao
+:::
+
+::: {.pub-venue}
+*International Journal of Hydrogen Energy* 42, 10466-10474, 2017
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.ijhydene.2016.12.059){.pub-link}
+:::
+:::
+
+:::
+
+:::
+
+### 2016
+
+::: {.pub-list-wrap}
+
+::: {.pub-list}
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Experimental and numerical investigations on flame stability of methane/air mixtures in mesoscale combustors filled with fibrous porous media
+
+::: {.pub-authors}
+Yi Liu, **Daoguan Ning**, Aiwu Fan, Hong Yao
+:::
+
+::: {.pub-venue}
+*Energy Conversion and Management* 123, 402-409, 2016
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.enconman.2016.06.058){.pub-link}
+:::
+:::
+
+:::
+
+:::
 
 ##
 ::: {.text-center style="font-size:0.75rem; color:#111; margin-top:2rem;"}
-© 2026 EMC<sup>2</sup></span> Lab. All rights reserved.
+© 2026 EMC<sup>2</sup> Lab. All rights reserved.
 :::
