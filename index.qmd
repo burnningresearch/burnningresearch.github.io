@@ -115,9 +115,9 @@ Charlotte, **21 Jun. 2026**. # Lab Event
 
 ## Selected Publications
 
-Below is a representative selection of recent publications. For the full
+Below is a representative selection of publications. For the full
 publication list, please refer to the
-[Google Scholar](https://scholar.google.com/citations?hl=en&user=Xi-B5WIAAAAJ)
+[Google Scholar](https://scholar.google.com/citations?user=189buh4AAAAJ&hl=en)
 profile.
 
 ::: {.pub-list-wrap}
@@ -126,91 +126,91 @@ profile.
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment
+#### Temperature and phase transitions of laser-ignited single iron particle
 
 ::: {.pub-authors}
-Jacky Kwok, Xilun Zhang, Mengdi Xu, Yuejiang Liu, Azalia Mirhoseini, Chelsea Finn, Marco Pavone
+**Daoguan Ning**, Yuriy Shoshin, Martijn van Stiphout, Jeroen van Oijen, Giulia Finotello, Philip de Goey
 :::
 
 ::: {.pub-venue}
-ECCV, 2026. **Best Paper Finalist**, CVPR Scalable Robot Learning Workshop
+*Combustion and Flame* 236, 111801, 2022
 :::
 :::
 
 ::: {.pub-links}
-[HTML](https://doi.org/10.1016/j.proci.2022.07.030){.pub-link} [PDF](/publications_files/papers/2022_Size_evolution.pdf){.pub-link} [Project](https://github.com/cover-vla/cover-vla){.pub-link}
+[Paper](https://doi.org/10.1016/j.combustflame.2021.111801){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies
+#### Burn time and combustion regime of laser-ignited single iron particle
 
 ::: {.pub-authors}
-Yinpei Dai, Hongze Fu, Jayjun Lee, Yuejiang Liu, Haoran Zhang, Jianing Yang, Chelsea Finn, Nima Fazeli, Joyce Chai
+**Daoguan Ning**, Yuriy Shoshin, Jeroen A. van Oijen, Giulia Finotello, L.P.H. de Goey
 :::
 
 ::: {.pub-venue}
-International Conference on Machine Learning (ICML), 2026. **Oral (0.7%)**
+*Combustion and Flame* 230, 111424, 2021
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://arxiv.org/abs/2603.04639){.pub-link} [Project](https://robomme.github.io/){.pub-link} [Code](https://github.com/RoboMME/robomme_benchmark){.pub-link}
+[Paper](https://doi.org/10.1016/j.combustflame.2021.111424){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Learning Long-Context Diffusion Policies via Past-Token Prediction
+#### Critical temperature for nanoparticle cloud formation during combustion of single micron-sized iron particle
 
 ::: {.pub-authors}
-Marcel Torne, Andy Tang, Yuejiang Liu, Chelsea Finn
+**Daoguan Ning**, Yuriy Shoshin, Jeroen A. van Oijen, Giulia Finotello, L.P.H. de Goey
 :::
 
 ::: {.pub-venue}
-Conference on Robot Learning (CoRL), 2025. **Best Paper**, RSS Robot Representation Workshop
+*Combustion and Flame* 244, 112296, 2022
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://arxiv.org/abs/2505.09561){.pub-link} [Project](https://long-context-dp.github.io/){.pub-link} [Code](https://github.com/long-context-dp/ldp){.pub-link}
+[Paper](https://doi.org/10.1016/j.combustflame.2022.112296){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Demo-SCORE: Curating Demonstrations using Online Experience
+#### Experimental investigation on non-premixed methane/air combustion in Y-shaped meso-scale combustors with/without fibrous porous media
 
 ::: {.pub-authors}
-Annie Chen, Alec Lessing, Yuejiang Liu, Chelsea Finn
+**Daoguan Ning**, Yi Liu, Ying Xiang, Aiwu Fan
 :::
 
 ::: {.pub-venue}
-Robotics: Science and Systems (RSS), 2025
+*Energy Conversion and Management* 138, 22-29, 2017
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://arxiv.org/abs/2503.03707){.pub-link} [Preprint](https://anniesch.github.io/demo-score/){.pub-link} [Code](https://github.com/alessing/demo-score){.pub-link}
+[Paper](https://doi.org/10.1016/j.enconman.2017.01.065){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Bidirectional Decoding: Improving Action Chunking via Guided Test-Time Sampling
+#### Size evolution during laser-ignited single iron particle combustion
 
 ::: {.pub-authors}
-Yuejiang Liu, Jubayer Ibn Hamid, Annie Xie, Yoonho Lee, Max Du, Chelsea Finn
+**Daoguan Ning**, Yuriy Shoshin, Jeroen van Oijen, Giulia Finotello, Philip de Goey
 :::
 
 ::: {.pub-venue}
-International Conference on Learning Representations (ICLR), 2025
+*Proceedings of the Combustion Institute* 39, 3561-3571, 2023
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://arxiv.org/abs/2408.17355){.pub-link} [Project](https://bid-robot.github.io/){.pub-link} [Code](https://github.com/YuejiangLIU/bid_diffusion){.pub-link}
+[Paper](https://doi.org/10.1016/j.proci.2022.07.030){.pub-link}
 :::
 :::
 
