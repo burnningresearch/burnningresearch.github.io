@@ -34,10 +34,9 @@ Welcome to the EMC<sup>2</sup> Lab at UNC Charlotte. We are interested in unders
 ## Open Positions
 
 ::: {.box}
-We welcome PhD students, postdoctoral researchers, and visiting students
-interested in developing next-generation energy, propulsion, and sustainable material processing technologies based on fundamental mechanisms revealed through experimental, theoretical, and computational approaches.
+We do not have any open positions at this time. Please check back for future openings.
 
-[Join Us — PhD Openings Available](Openning.qmd){.btn-app}
+[Openings Information](Openning.qmd){.btn-app}
 :::
 
 ## Research Directions
@@ -126,91 +125,109 @@ profile.
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Temperature and phase transitions of laser-ignited single iron particle
+#### Ignition temperature and combustion dynamics of B-HTPB composite microparticles
 
 ::: {.pub-authors}
-**Daoguan Ning**, Yuriy Shoshin, Martijn van Stiphout, Jeroen van Oijen, Giulia Finotello, Philip de Goey
+**Daoguan Ning**, Dongwon Ka, Andy Huu Huynh, Yuzhe Li, Xiaolin Zheng
 :::
 
 ::: {.pub-venue}
-*Combustion and Flame* 236, 111801, 2022
+*Combustion and Flame* 286, 114804, 2026
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://doi.org/10.1016/j.combustflame.2021.111801){.pub-link}
+[Paper](https://doi.org/10.1016/j.combustflame.2026.114804){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Burn time and combustion regime of laser-ignited single iron particle
+#### Circular flame experiments quantify burn rate and stretch sensitivity in Al/PVDF solid composites
 
 ::: {.pub-authors}
-**Daoguan Ning**, Yuriy Shoshin, Jeroen A. van Oijen, Giulia Finotello, L.P.H. de Goey
+Dongwon Ka, **Daoguan Ning**, Stephen D. Tse, Xiaolin Zheng
 :::
 
 ::: {.pub-venue}
-*Combustion and Flame* 230, 111424, 2021
+*Proceedings of the Combustion Institute* 42, 106661, 2026
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://doi.org/10.1016/j.combustflame.2021.111424){.pub-link}
+[Paper](https://doi.org/10.1016/j.proci.2026.106661){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Critical temperature for nanoparticle cloud formation during combustion of single micron-sized iron particle
+#### Combustion characteristics of sub-millimeter aluminum droplets in high-temperature steam
 
 ::: {.pub-authors}
-**Daoguan Ning**, Yuriy Shoshin, Jeroen A. van Oijen, Giulia Finotello, L.P.H. de Goey
+Shuguo Shi, **Daoguan Ning**, Thomas Krenn, Haowen Chen, Can Ruan, Tao Li, Andreas Dreizler
 :::
 
 ::: {.pub-venue}
-*Combustion and Flame* 244, 112296, 2022
+*Advanced Powder Technology* 37, 105469, 2026
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://doi.org/10.1016/j.combustflame.2022.112296){.pub-link}
+[Paper](https://doi.org/10.1016/j.apt.2026.105469){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Experimental investigation on non-premixed methane/air combustion in Y-shaped meso-scale combustors with/without fibrous porous media
+#### Self-propagating aluminothermic reduction for recycling key battery materials
 
 ::: {.pub-authors}
-**Daoguan Ning**, Yi Liu, Ying Xiang, Aiwu Fan
+Matthew Szedlock, Dongwon Ka, Yuzhe Li, Mathias Kiefer, Dongjae Kong, **Daoguan Ning**, Wylie Kau, William Tarpeh, Xiaolin Zheng
 :::
 
 ::: {.pub-venue}
-*Energy Conversion and Management* 138, 22-29, 2017
+*Separation and Purification Technology* 420, 140348, 2026
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://doi.org/10.1016/j.enconman.2017.01.065){.pub-link}
+[Paper](https://doi.org/10.1016/j.seppur.2026.140348){.pub-link}
 :::
 :::
 
 ::: {.box .pub-entry}
 ::: {.pub-main}
-#### Size evolution during laser-ignited single iron particle combustion
+#### Size-resolved ignition temperatures of isolated iron microparticles
 
 ::: {.pub-authors}
-**Daoguan Ning**, Yuriy Shoshin, Jeroen van Oijen, Giulia Finotello, Philip de Goey
+**Daoguan Ning**, Yuhang Li, Tao Li, Benjamin Böhm, Andreas Dreizler
 :::
 
 ::: {.pub-venue}
-*Proceedings of the Combustion Institute* 39, 3561-3571, 2023
+*Combustion and Flame* 270, 113779, 2024
 :::
 :::
 
 ::: {.pub-links}
-[Paper](https://doi.org/10.1016/j.proci.2022.07.030){.pub-link}
+[Paper](https://doi.org/10.1016/j.combustflame.2024.113779){.pub-link}
+:::
+:::
+
+::: {.box .pub-entry}
+::: {.pub-main}
+#### Temperature of burning iron microparticles with in-situ resolved initial sizes
+
+::: {.pub-authors}
+**Daoguan Ning**, Tao Li, Benjamin Böhm, Andreas Dreizler
+:::
+
+::: {.pub-venue}
+*Combustion and Flame* 270, 113737, 2024
+:::
+:::
+
+::: {.pub-links}
+[Paper](https://doi.org/10.1016/j.combustflame.2024.113737){.pub-link}
 :::
 :::
 
@@ -221,6 +238,8 @@ profile.
 ## Contact
 ::: {.box .contact-box}
 **Email:** <dning@charlotte.edu>
+
+**Office:** Duke Centennial Hall, Room 361
 
 **Address:** Department of Mechanical Engineering and Engineering Science, University of North Carolina at Charlotte, 9201 University City Blvd, Charlotte, NC 28223
 :::
