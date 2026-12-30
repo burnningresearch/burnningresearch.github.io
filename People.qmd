@@ -50,25 +50,25 @@ University of North Carolina, Charlotte
 ## Graduate Students
 
 ::: {.box}
-We are recruiting! See [Openings](Openning.qmd) for current positions.
+No open positions at this time.
 :::
 
 ## Undergraduate Students
 
 ::: {.box}
-We are recruiting! See [Openings](Openning.qmd) for current positions.
+No open positions at this time.
 :::
 
 ## Research Staff
 
 ::: {.box}
-We are recruiting! See [Openings](Openning.qmd) for current positions.
+No open positions at this time.
 :::
 
 ## Visiting Scholars
 
 ::: {.box}
-We are recruiting! See [Openings](Openning.qmd) for current positions.
+No open positions at this time.
 :::
 
 ## Alumni
