@@ -13,7 +13,7 @@ format:
 ## Courses
 
 ::: {.box}
-Course information will be posted here.
+**MEGR 3114:** Fluid Mechanics
 :::
 
 ##
