@@ -15,41 +15,7 @@ format:
 
 ::: {.box}
 
-Our lab has openings for 3 fully funded PhD students and several
-visiting students in 2027. Please email the application first,
-including a CV, research interests, and links to representative work.
-
-Due to the high volume of inquiries, I may not be able to respond to every
-message. If you believe you are a strong fit and do not receive a reply
-within one week, you may follow up by email using the subject line
-"UNCC-PhD Application | [Expected Role] | [Current Affiliation]".
-
-[Apply Now](mailto:dning@charlotte.edu?subject=Prospective%20PhD%20Student&body=Dear%20Dr.%20Ning,%0A%0A){.btn-app}
-:::
-
-::: {.box-grid-3}
-
-::: {.box}
-### PhD Students
-
-For PhD applicants, please also apply through the
-[UNC Charlotte Mechanical Engineering graduate admission process](https://mees.charlotte.edu/graduate-programs/graduate-admission/).
-:::
-
-::: {.box}
-### Postdoc Researchers
-
-For postdoc applicants, please include a CV, representative papers,
-reference contacts, and possible project directions.
-:::
-
-::: {.box}
-### Research Interns
-
-For internship or visiting applicants, please include an expected timeline,
-funding status, and research interests.
-:::
-
+We do not have any open positions at this time. Please check back for future openings.
 :::
 
 ## Fellowship Resources
@@ -99,6 +65,8 @@ funding status, and research interests.
 
 ::: {.box .contact-box}
 **Email:** <dning@charlotte.edu>
+
+**Office:** Duke Centennial Hall, Room 361
 
 **Address:** Department of Mechanical Engineering and Engineering Science, University of North Carolina at Charlotte, 9201 University City Blvd, Charlotte, NC 28223
 :::
